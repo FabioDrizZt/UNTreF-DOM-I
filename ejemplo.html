@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <h1>Restaurante <em>Argento</em></h1>
+  <h2>Platos</h2>
+  <ul id="platos"></ul>
+    <!-- Aqui se cargaran los platos -->
+  </ul>
+  <script>
+    const platos = document.querySelector("#platos");
+    platos.innerHTML = `  
+        <li>Bread Basket</li>
+        <li>Honey Almond Granola with Fruits</li>
+        <li>Belgian Waffle</li>
+        <li>Scrambled eggs</li>
+    `;
+
+  </script>
+</body>
+</html>
